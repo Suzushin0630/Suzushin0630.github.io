@@ -131,7 +131,7 @@ body::after {
 
 /* ─── Layout shift for sidebar ────────────────────────────── */
 @media (min-width:1024px) {
-  body { padding-left: var(--nav-w); }
+  .work-main { margin-left: var(--nav-w); }
 }
 @media (max-width:1023px) {
   body { cursor:auto; padding-top:56px; }
